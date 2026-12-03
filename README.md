@@ -2,7 +2,7 @@
 
 I’m Camille, a product designer. I’m building a collection of reusable AI skills for the design and product management work I do.
 
-## First planned skill · Art direction for AI-generated websites
+## First planned skill · UI refinement for AI-generated websites
 
 When an AI-generated page feels generic, I start with the person using it. What should they notice first? Which words would they actually use? Those answers guide the layout, typography, imagery and interface copy.
 
